@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajendra Rai - Portfolio</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress-->
+  <div id="progress"></div>
+
+  <!--  video background -->
+  <header id="hero">
+    <video autoplay loop muted playsinline id="bg-video">
+      <source src="images/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar">
+      <div class="logo">Ajendra Rai</div>
+      <button id="menu-btn" aria-label="Toggle navigation">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Ajendra Rai</h1>
+      <p>Frontend Developer & UI/UX Enthusiast</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I'm Ajendra Rai, a Computer Science student at Herald College Kathmandu. I love building clean and responsive websites using HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>HTML5</div>
+        <div>CSS3</div>
+        <div>JavaScript</div>
+        <div>Flexbox & Grid</div>
+        <div>Responsive Design</div>
+        <div>Git</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <img src="images/portfolio.png" alt="Portfolio">
+          <h3>Personal Portfolio</h3>
+          <p>Responsive portfolio with video background and mobile menu.</p>
+        </div>
+        <div class="card">
+          <img src="images/hckvr.png" alt="HCK VR Tour">
+          <h3>HCK Virtual Tour</h3>
+          <p>3D tour built with Unity WebGL.</p>
+        </div>
+        <div class="card">
+          <img src="images/weather.png" alt="Weather App">
+          <h3>Weather App</h3>
+          <p>Simple weather forecast using API.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Ajendra Rai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
